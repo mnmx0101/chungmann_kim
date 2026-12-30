@@ -55,7 +55,7 @@ Work in Progress
 Professional Experience
 =======================
 
-* **Food and Agriculture Organization (FAO), IPC Global Support Unit** (Feb 2024 - Dec 2026)
+* **Food and Agriculture Organization (FAO), IPC Global Support Unit** (Feb 2024 - Dec 2025; Feb 2026 - Dec 2026)
   * *Data Scientist & Modelling Specialist*
 * **Food and Agriculture Organization (FAO), IPC Global Support Unit** (Oct 2022 - Aug 2023)
   * *Food Security Analyst*
