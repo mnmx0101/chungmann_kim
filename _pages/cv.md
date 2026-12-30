@@ -59,7 +59,7 @@ Professional Experience
   * *Data Scientist & Modelling Specialist*
 * **Food and Agriculture Organization (FAO), IPC Global Support Unit** (Oct 2022 - Aug 2023)
   * *Food Security Analyst*
-* **International Fund for Agricultural Development (IFAD)** (Sep 2023 - Jan 2024)
+* **International Fund for Agricultural Development (IFAD)** (Sep 2023 - Mar 2024)
   * *Impact Assessment Specialist*
 * **International Food Policy Research Institute (IFPRI)** (Oct 2018 - Jan 2019)
   * *Research Intern*
